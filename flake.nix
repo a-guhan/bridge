@@ -26,11 +26,10 @@
                 pkgs.perl
                 pkgs.pkg-config
                 pkgs.openssl
+		pkgs.cargo-watch.out
             ];
-            shellHook = ''
-              echo "You are in Bridge's dev shell!"
-            '';
-          };
+        };
         }
     );
 }
+
